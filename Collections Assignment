@@ -1,0 +1,96 @@
+
+1. Write a program to print the elements from List using normal for loop.
+package basics;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+//import java.util.LinkedList;
+import java.util.List;
+
+public class Collectionlist {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List<String> fruits = new ArrayList<String>();
+		fruits.add("Apple");
+		fruits.add("Banana");
+		fruits.add("Orange");
+		fruits.add("Grape");
+		fruits.add("Pomogranate");
+		fruits.add("Starfruit");
+		System.out.println("Elements of the list using a normal for loop");
+		
+		for (int a=0;a<fruits.size();a++) {
+			System.out.println(fruits.get(a));
+		}
+		
+		
+		
+		
+	}
+
+}
+
+Output:
+Apple
+Banana
+Orange
+Grape
+Pomogranate
+Starfruit
+
+2. Write a program to store the elements in Set and print by sorting order.
+package basics;
+import java.util.Set;
+import java.util.TreeSet;
+
+public class Collectionset {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Set<Integer> set = new TreeSet<>();
+		set.add(90);
+		set.add(50);
+		set.add(30);
+		set.add(70);
+		set.add(40);
+		set.add(20);
+		set.add(80);
+		System.out.println("Sorting order elements");
+		System.out.println(set);
+		
+
+	}
+
+}
+
+Output:
+Sorting order elements
+[20, 30, 40, 50, 70, 80, 90]
+
+3. Write a program to store the elements in Map <String,String> and print the elements.
+package basics;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Collectionmap {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Map<String,String> map =new HashMap<>();
+		map.put("Alice in Wonderland ", "Lewis Carroll");
+		map.put("Animal Farm", "George Orwell");
+		map.put("Pride and Prejudice","Jane Austen");
+		map.put("The Adventures of Sherlock Holmes","Arthur Conan Doyle" );
+		map.put("A Tale of Two Cities","Charles Dickens" );
+		System.out.println("Book Name And Author Name");
+		System.out.println(map);
+
+	}
+
+}
+
+Output:
+Book Name And Author Name
+{Pride and Prejudice=Jane Austen, Alice in Wonderland =Lewis Carroll, Animal Farm=George Orwell, The Adventures of Sherlock Holmes=Arthur Conan Doyle, A Tale of Two Cities=Charles Dickens}
